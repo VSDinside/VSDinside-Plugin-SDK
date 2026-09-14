@@ -1,89 +1,46 @@
-# VSDinside Plugin SDK
+<p align="center">
+  <img src="_Images/logo.png" height="128">
+  <h1 align="center">StreamDock Device SDK</h1>
+</p>
 
-<div align="center">
+<p align="center">
+  <a aria-label="Join Discord Community" href="https://discord.gg/WvCkKRGavX">
+    <img alt="" src="https://img.shields.io/badge/Join%20Discord-5865F2.svg?style=for-the-badge&logo=Discord&logoColor=white">
+  </a>
+</p>
 
-[![License](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
-[![Documentation](https://img.shields.io/badge/docs-sdk.key123.vip-brightgreen.svg)](https://sdk.key123.vip/en/)
+## Getting Started
 
-</div>
+Visit [https://creator.key123.vip/en/guide/get-started.html](https://creator.key123.vip/en/guide/get-started.html) to start using our SDK. Here you'll find:
 
-## 🚀 Introduction
+- Complete API Documentation
+- Plugin Development Guide
+- Example Code
+- Best Practices
 
-Welcome to the official VSDinside Plugin SDK repository! Here you'll find various programming language templates and a complete development toolkit for creating VSDinside plugins. With our SDK, developers can easily create and publish their own VSDinside plugins.
+**Of course, you can also go to the folder within the SDK you want and check the README file to view the usage examples.**
 
-## ✨ Key Features
+## Developer Community
 
-- 📦 Multi-language Development Templates
-- 🛠️ Complete Plugin Development SDK
-- 📚 Comprehensive Documentation
-- 🔌 Streamlined Plugin Publishing Process
+We value feedback and suggestions from every developer. Join our vibrant community:
 
-## 📂 Development Templates
+- [Discord Community](https://discord.gg/WvCkKRGavX) - Join other developers, share experiences and get help
 
-This repository includes plugin development templates for:
+## Feedback
 
-- JavaScript
-- Vue
-- Node.js
-- C++
-- Qt
-- Python
+StreamDock grows with support from our community. If you have any suggestions or encounter issues:
 
-## 🔨 Quick Start
+- Use GitHub Issues to report problems
+- Connect with us directly on Discord
 
-1. Choose a template in your preferred programming language
-2. Clone the repository and install dependencies
-3. Develop your plugin following the template
-4. Test your plugin
-5. Publish to [Space Platform](https://space.key123.vip?software=StreamDock&client=VSDCraft&lang=en)
+## Contributing
 
-## 📚 Documentation
+We welcome all forms of contributions, including:
 
-Visit our [Official Development Documentation](https://sdk.key123.vip/) to get:
+- Submitting new plugins
+- Improving existing features
+- Reporting issues
 
-- Detailed SDK Building Guide
-- API Reference Documentation
-- FAQ
+## License
 
-Visit our [AI-Generated Documentation](https://deepwiki.com/VSDinside/VSDinside-Plugin-SDK) to get:
-
-- Detailed Plugin Development Guide
-- Detailed Documentation for Templates in Each Language
-
-For those building their own SDK templates, we recommend you check out the [Official Development Documentation](https://sdk.key123.vip/)
-
-To quickly get started developing plugins using the templates in this repository, we recommend you check out the [AI-Generated Documentation](https://deepwiki.com/VSDinside/VSDinside-Plugin-SDK)
-
-## 🎯 Plugin Publishing
-
-Completed plugins can be published to the [Space Platform](https://space.key123.vip?software=StreamDock&client=VSDCraft&lang=en) to share your creation with more users.
-
-## 🤝 Contributing
-
-We welcome community contributions! If you want to contribute:
-
-1. Fork the repository
-2. Create your feature branch (`git checkout -b feature/AmazingFeature`)
-3. Commit your changes (`git commit -m 'Add some AmazingFeature'`)
-4. Push to the branch (`git push origin feature/AmazingFeature`)
-5. Open a Pull Request
-
-## 📄 License
-
-This project is licensed under the [MIT License](LICENSE).
-
-## 📮 Contact Us
-
-- 📧 Email: vsdinside@gmail.com
-- 💡 Issues: [GitHub Issues](https://github.com/VSDinside/VSDinside-Plugin-SDK/issues)
-- 🌐 Documentation: [https://sdk.key123.vip](https://sdk.key123.vip/en/)
-- 🏪 Plugin Market: [Space Platform](https://space.key123.vip?software=StreamDock&client=VSDCraft&lang=en)
-- 💬 Discord：[Join our community](https://discord.vsdinside.com/)
-
----
-
-<div align="center">
-
-Thank you for using VSDinside Plugin SDK! If you find this project helpful, please consider giving us a ⭐️
-
-</div>
+This project is licensed under the [MIT](LICENSE).
